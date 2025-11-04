@@ -2,6 +2,10 @@
 
 An MCP server for storing and retrieving information using vector embeddings via the [AI Embeddings API](https://ai-embeddings.vercel.app/).
 
+<a href="https://glama.ai/mcp/servers/@RichardFelix999/Knowledge-EmbeddingAPI-MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@RichardFelix999/Knowledge-EmbeddingAPI-MCP/badge" alt="Embedding Storage Server MCP server" />
+</a>
+
 ## Features
 
 - Store content with automatically generated embeddings
